@@ -1,0 +1,29 @@
+<html>
+
+<head>
+</head>
+
+<body>
+    <input type="number" id="grade" value="0" />
+    <button onclick="grade()">Grade</button>
+    <p id="result">ผลลัพธ์: กรุณากรอกคะแนน</p>
+    <script>
+        function grade() {
+            var grade = document.getElementById("grade").value;
+            var result = document.getElementById("result");
+            if (grade >= 80) {
+                result.innerHTML = "ผลลัพธ์: A";
+            } else if (grade >= 70) {
+                result.innerHTML = "ผลลัพธ์: B";
+            } else if (grade >= 60) {
+                result.innerHTML = "ผลลัพธ์: C";
+            } else if (grade >= 50) {
+                result.innerHTML = "ผลลัพธ์: D";
+            } else {
+                result.innerHTML = "ผลลัพธ์: F";
+            }
+        }
+    </script>
+</body>
+
+</html>
